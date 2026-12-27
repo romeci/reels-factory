@@ -4,6 +4,7 @@ google-genai>=1.0.0
 requests>=2.31.0
 Pillow>=10.0.0
 jsonschema>=4.20.0
+edge-tts>=7.2.0  # voz neural pt-BR dos tutoriais (ver docs/VOZ.md)
 
 # Опционально — только для `/finish --with-subs` (субтитры через локальный Whisper).
 # Тянет torch (~2 GB), поэтому отключено по умолчанию. Раскомментируй, если нужны субтитры:
