@@ -22,6 +22,8 @@ function parseArgs(argv) {
 }
 
 async function generateSlide(templateName, slideData, outputPath) {
+  // Category names use underscores (text_slide); template files use hyphens (text-slide.html)
+  templateName = templateName.replace(/_/g, '-');
   const TEMPLATES_DIR = path.join(__dirname, '..', '..', '..', 'studio', 'templates');
   const templateFile = path.join(TEMPLATES_DIR, `${templateName}.html`);
 

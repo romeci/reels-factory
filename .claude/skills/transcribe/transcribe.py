@@ -50,7 +50,7 @@ def main():
     # Транскрипция с пословными таймкодами
     result = model.transcribe(
         video_path,
-        language="ru",
+        language="pt",
         word_timestamps=True,
         verbose=False
     )

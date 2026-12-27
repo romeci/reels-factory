@@ -1,29 +1,31 @@
-# Профиль создателя контента
+# Perfil do criador de conteúdo
 
-## Ниша
-Технологии ИИ, IT, веб-разработка, дисциплина, мотивация
+## Nicho
+Tecnologia, IA aplicada, ferramentas de produtividade e desenvolvimento web
+(em português brasileiro — público BR)
 
-## Целевая аудитория
-- Возраст: любой
-- Интересы: широкая аудитория
-- Уровень: любой
+## Audiência
+- Idade: 25-45
+- Interesses: IA, automação, produtividade, negócios digitais
+- Nível: intermediário
 
-## Тон голоса
-Экспертный
+## Tom de voz
+Especialista, direto, sem enrolação
 
-## Предпочтительные форматы Reels
-- Говорящая голова с B-roll
-- Скринкасты с комментариями
-- Быстрые советы (tips)
-- Сторителлинг
-- До/после
-- Топ-списки
+## Formatos preferidos de Reels
+- Talking head com B-roll
+- Screencasts comentados
+- Dicas rápidas
+- Storytelling
+- Antes/depois
+- Listas (top N)
 
-## Языки контента
-Русский
+## Idiomas do conteúdo
+Português brasileiro (pt-BR) — roteiro, legenda, caption e hashtags em pt-BR
 
-## Стиль визуала
-Универсальный (подбирается под тему)
+## Estilo visual
+Universal (escolhido conforme a pauta); capas sempre em pt-BR
 
-## Базовый принцип
-Каждый Reel должен приносить реальную пользу простым людям. Бесполезный контент не публикуется — только то, что даёт ценность и мотивирует подписаться.
+## Princípio básico
+Todo Reel precisa entregar valor real e simples. Conteúdo inútil não é
+publicado — só publica o que gera valor e motiva a seguir o perfil.

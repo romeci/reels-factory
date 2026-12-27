@@ -1,0 +1,11 @@
+.git
+node_modules
+.venv
+projects
+.env
+*.pyc
+__pycache__
+.DS_Store
+.bg-shell
+history
+strategy

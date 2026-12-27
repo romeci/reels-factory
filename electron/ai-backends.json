@@ -22,6 +22,17 @@
       "args": [],
       "install_hint": "npm install -g @openai/codex"
     },
+    "opencode": {
+      "label": "OpenCode (Muse Ember 1.1)",
+      "description": "OpenCode local com modelo opencode-go/muse-ember-1.1",
+      "command": {
+        "win32": "opencode",
+        "darwin": "opencode",
+        "linux": "opencode"
+      },
+      "args": ["--model", "opencode-go/muse-ember-1.1"],
+      "install_hint": null
+    },
     "shell": {
       "label": "Shell",
       "description": "Обычный терминал — набирай любую команду сам",
@@ -34,6 +45,6 @@
       "install_hint": null
     }
   },
-  "default": "claude",
-  "order": ["claude", "codex", "shell"]
+  "default": "opencode",
+  "order": ["opencode", "claude", "codex", "shell"]
 }
