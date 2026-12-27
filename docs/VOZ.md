@@ -1,11 +1,13 @@
 # Voz padrão dos tutoriais animados (registro — 2026-12-26)
 
-## Melhor forma de voz (aprovada pelo usuário)
+## Melhores formas de voz (AMBAS aprovadas pelo usuário — 2026-12-27)
 - **Ferramenta:** `edge-tts` (vozes neurais Edge, serviço online gratuito)
-- **Voz padrão:** `pt-BR-FranciscaNeural` (feminina), `--rate=+5%`
-- **Alternativa masculina (amostra entregue):** `pt-BR-AntonioNeural`, `--rate=+12%`
-  nas amostras curtas p/ caber no timing das cenas; em produção usar `+5%` e
-  re-temporizar as cenas pela duração real do áudio.
+- **Feminina (padrão quando não especificada):** `pt-BR-FranciscaNeural`, `--rate=+5%`
+- **Masculina:** `pt-BR-AntonioNeural`, `--rate=+5%` (a amostra comparativa foi
+  gerada a `+12%` só p/ caber no timing das cenas existentes; em produção usar
+  `+5%` e re-temporizar as cenas pela duração real do áudio).
+- **Regra:** toda narração usa **uma das duas** — a que o usuário escolher no
+  pedido (ou informar no projeto). Sem escolha explícita, usar a Francisca.
 - **Fallback offline:** macOS `say` voz `Luciana` pt-BR (robótica — só se o
   Edge TTS estiver indisponível; nunca como padrão).
 
